@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Каталог проектов домов House Element — открытые данные</title>
+<meta name="description" content="Машиночитаемый каталог проектов домов House Element (Киров): площади, этажность, ориентировочные цены, состав этапов и условия оплаты.">
+<link rel="alternate" type="application/json" href="/geo/catalog.json">
+<style>
+ body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#1c1c1c;background:#faf9f7}
+ .wrap{max-width:960px;margin:0 auto;padding:32px 20px 64px}
+ h1{font-size:28px;line-height:1.25;margin:0 0 8px}
+ p.lead{color:#555;margin:0 0 24px}
+ table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:15px}
+ th,td{padding:10px 12px;text-align:left;border-bottom:1px solid #eee}
+ th{background:#f2efea;font-weight:600}
+ td:not(:first-child){white-space:nowrap}
+ a{color:#8a4b2a}
+ .note{margin-top:20px;font-size:14px;color:#666}
+ ul.files{list-style:none;padding:0;font-size:15px}
+ ul.files li{margin:6px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Каталог проектов домов House Element</h1>
+  <p class="lead">Открытые данные: площади, этажность и ориентировочные цены. Город Киров и Кировская область.</p>
+  <table>
+    <thead><tr><th>Проект</th><th>Площадь дома, м²</th><th>С террасой, м²</th><th>Этажей</th><th>Спален</th><th>Коробка, ₽ (ориентир)</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><a href="/catalog/detail/bazovy-prostor">Базовый простор</a></td>
+        <td>130,15</td>
+        <td>159,77</td>
+        <td>—</td>
+        <td>3</td>
+        <td>6 507 500</td>
+      </tr>
+      <tr>
+        <td><a href="/catalog/detail/blokkhaus-m">Блокхаус М</a></td>
+        <td>82,32</td>
+        <td>—</td>
+        <td>1</td>
+        <td>3</td>
+        <td>4 115 000</td>
+      </tr>
+      <tr>
+        <td><a href="/catalog/detail/format">Формат</a></td>
+        <td>98,1</td>
+        <td>133,2</td>
+        <td>—</td>
+        <td>3</td>
+        <td>4 905 000</td>
+      </tr>
+      <tr>
+        <td><a href="/catalog/detail/freym">Фрейм</a></td>
+        <td>140</td>
+        <td>185</td>
+        <td>—</td>
+        <td>3</td>
+        <td>7 000 000</td>
+      </tr>
+      <tr>
+        <td><a href="/catalog/detail/kvant">Квант</a></td>
+        <td>123</td>
+        <td>—</td>
+        <td>2</td>
+        <td>4</td>
+        <td>6 150 000</td>
+      </tr>
+      <tr>
+        <td><a href="/catalog/detail/lumen">Lumen</a></td>
+        <td>73,0</td>
+        <td>91</td>
+        <td>1</td>
+        <td>3</td>
+        <td>3 650 000</td>
+      </tr>
+      <tr>
+        <td><a href="/catalog/detail/praymkhaus">Праймхаус</a></td>
+        <td>136</td>
+        <td>168,7</td>
+        <td>—</td>
+        <td>3</td>
+        <td>6 800 000</td>
+      </tr>
+      <tr>
+        <td><a href="/catalog/detail/proekt-gyord">ГЁРД</a></td>
+        <td>57,0</td>
+        <td>82,3</td>
+        <td>1</td>
+        <td>2</td>
+        <td>2 850 000</td>
+      </tr>
+      <tr>
+        <td><a href="/catalog/detail/proekt-icon">ICON</a></td>
+        <td>100,6</td>
+        <td>146,6</td>
+        <td>1</td>
+        <td>—</td>
+        <td>5 030 000</td>
+      </tr>
+      <tr>
+        <td><a href="/catalog/detail/proekt-svarog">СВАРОГ</a></td>
+        <td>73,0</td>
+        <td>98</td>
+        <td>—</td>
+        <td>2</td>
+        <td>3 650 000</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="note">Цена — ориентир за коробку (фундамент, стены, кровля) для материала, указанного в карточке проекта.
+     Итоговая стоимость зависит от технологии стен и комплектации, считается индивидуально и фиксируется в смете.
+     Оплата по этапам: 30% предоплата, 30% при готовности наполовину, остаток после подписания акта. Гарантия 5 лет.</p>
+  <h2 style="font-size:20px;margin-top:32px">Данные для машин</h2>
+  <ul class="files">
+    <li><a href="/geo/catalog.json">catalog.json</a> — все проекты одной структурой</li>
+    <li><a href="/geo/houses.jsonld">houses.jsonld</a> — разметка Schema.org (ItemList + House)</li>
+    <li><a href="/geo/llms.txt">llms.txt</a> — краткая справка для ИИ-агентов</li>
+    <li><a href="/geo/etapy-i-oplata.md">etapy-i-oplata.md</a> — этапы и оплата</li>
+    <li><a href="/geo/garantiya.md">garantiya.md</a> — гарантия 5 лет: что покрывает и что нет</li>
+    <li><a href="/geo/tehnologii.md">tehnologii.md</a> — каркас, брус, газобетон, кирпич</li>
+  </ul>
+  <p class="note">House Element — ИП Шумайлов Сергей Алексеевич, ИНН 432204926876. Киров, ул. Воровского, 43, офис 614.
+     Телефон +7 (912) 336-87-87. <a href="https://house-element.ru">house-element.ru</a></p>
+</div>
+</body>
+</html>

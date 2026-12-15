@@ -1,0 +1,335 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Каталог проектов домов House Element",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "House",
+        "name": "Проект дома «Базовый простор»",
+        "url": "https://house-element.ru/catalog/detail/bazovy-prostor",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "130,15",
+          "unitCode": "MTK"
+        },
+        "numberOfRooms": 3,
+        "offers": {
+          "@type": "Offer",
+          "price": 6507500,
+          "priceCurrency": "RUB",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 6507500,
+            "priceCurrency": "RUB"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://house-element.ru/catalog/detail/bazovy-prostor",
+          "seller": {
+            "@type": "GeneralContractor",
+            "name": "House Element",
+            "url": "https://house-element.ru"
+          }
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "House",
+        "name": "Проект дома «Блокхаус М»",
+        "url": "https://house-element.ru/catalog/detail/blokkhaus-m",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "82,32",
+          "unitCode": "MTK"
+        },
+        "numberOfRooms": 3,
+        "numberOfBathroomsTotal": 2,
+        "numberOfFloorLevels": 1,
+        "offers": {
+          "@type": "Offer",
+          "price": 4115000,
+          "priceCurrency": "RUB",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 4115000,
+            "priceCurrency": "RUB"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://house-element.ru/catalog/detail/blokkhaus-m",
+          "seller": {
+            "@type": "GeneralContractor",
+            "name": "House Element",
+            "url": "https://house-element.ru"
+          }
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "House",
+        "name": "Проект дома «Формат»",
+        "url": "https://house-element.ru/catalog/detail/format",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "98,1",
+          "unitCode": "MTK"
+        },
+        "numberOfRooms": 3,
+        "offers": {
+          "@type": "Offer",
+          "price": 4905000,
+          "priceCurrency": "RUB",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 4905000,
+            "priceCurrency": "RUB"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://house-element.ru/catalog/detail/format",
+          "seller": {
+            "@type": "GeneralContractor",
+            "name": "House Element",
+            "url": "https://house-element.ru"
+          }
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "House",
+        "name": "Проект дома «Фрейм»",
+        "url": "https://house-element.ru/catalog/detail/freym",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "140",
+          "unitCode": "MTK"
+        },
+        "numberOfRooms": 3,
+        "offers": {
+          "@type": "Offer",
+          "price": 7000000,
+          "priceCurrency": "RUB",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 7000000,
+            "priceCurrency": "RUB"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://house-element.ru/catalog/detail/freym",
+          "seller": {
+            "@type": "GeneralContractor",
+            "name": "House Element",
+            "url": "https://house-element.ru"
+          }
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "House",
+        "name": "Проект дома «Квант»",
+        "url": "https://house-element.ru/catalog/detail/kvant",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "123",
+          "unitCode": "MTK"
+        },
+        "numberOfRooms": 4,
+        "numberOfBathroomsTotal": 2,
+        "numberOfFloorLevels": 2,
+        "offers": {
+          "@type": "Offer",
+          "price": 6150000,
+          "priceCurrency": "RUB",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 6150000,
+            "priceCurrency": "RUB"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://house-element.ru/catalog/detail/kvant",
+          "seller": {
+            "@type": "GeneralContractor",
+            "name": "House Element",
+            "url": "https://house-element.ru"
+          }
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "House",
+        "name": "Проект дома «Lumen»",
+        "url": "https://house-element.ru/catalog/detail/lumen",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "73,0",
+          "unitCode": "MTK"
+        },
+        "numberOfRooms": 3,
+        "numberOfFloorLevels": 1,
+        "offers": {
+          "@type": "Offer",
+          "price": 3650000,
+          "priceCurrency": "RUB",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 3650000,
+            "priceCurrency": "RUB"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://house-element.ru/catalog/detail/lumen",
+          "seller": {
+            "@type": "GeneralContractor",
+            "name": "House Element",
+            "url": "https://house-element.ru"
+          }
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "House",
+        "name": "Проект дома «Праймхаус»",
+        "url": "https://house-element.ru/catalog/detail/praymkhaus",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "136",
+          "unitCode": "MTK"
+        },
+        "numberOfRooms": 3,
+        "numberOfBathroomsTotal": 2,
+        "offers": {
+          "@type": "Offer",
+          "price": 6800000,
+          "priceCurrency": "RUB",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 6800000,
+            "priceCurrency": "RUB"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://house-element.ru/catalog/detail/praymkhaus",
+          "seller": {
+            "@type": "GeneralContractor",
+            "name": "House Element",
+            "url": "https://house-element.ru"
+          }
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "House",
+        "name": "Проект дома «ГЁРД»",
+        "url": "https://house-element.ru/catalog/detail/proekt-gyord",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "57,0",
+          "unitCode": "MTK"
+        },
+        "numberOfRooms": 2,
+        "numberOfBathroomsTotal": 1,
+        "numberOfFloorLevels": 1,
+        "offers": {
+          "@type": "Offer",
+          "price": 2850000,
+          "priceCurrency": "RUB",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 2850000,
+            "priceCurrency": "RUB"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://house-element.ru/catalog/detail/proekt-gyord",
+          "seller": {
+            "@type": "GeneralContractor",
+            "name": "House Element",
+            "url": "https://house-element.ru"
+          }
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "House",
+        "name": "Проект дома «ICON»",
+        "url": "https://house-element.ru/catalog/detail/proekt-icon",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "100,6",
+          "unitCode": "MTK"
+        },
+        "numberOfFloorLevels": 1,
+        "offers": {
+          "@type": "Offer",
+          "price": 5030000,
+          "priceCurrency": "RUB",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 5030000,
+            "priceCurrency": "RUB"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://house-element.ru/catalog/detail/proekt-icon",
+          "seller": {
+            "@type": "GeneralContractor",
+            "name": "House Element",
+            "url": "https://house-element.ru"
+          }
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "House",
+        "name": "Проект дома «СВАРОГ»",
+        "url": "https://house-element.ru/catalog/detail/proekt-svarog",
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "73,0",
+          "unitCode": "MTK"
+        },
+        "numberOfRooms": 2,
+        "offers": {
+          "@type": "Offer",
+          "price": 3650000,
+          "priceCurrency": "RUB",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "price": 3650000,
+            "priceCurrency": "RUB"
+          },
+          "availability": "https://schema.org/InStock",
+          "url": "https://house-element.ru/catalog/detail/proekt-svarog",
+          "seller": {
+            "@type": "GeneralContractor",
+            "name": "House Element",
+            "url": "https://house-element.ru"
+          }
+        }
+      }
+    }
+  ]
+}
