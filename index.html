@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Каталог проектов домов House Element — открытые данные</title>
-<meta name="description" content="Машиночитаемый каталог проектов домов House Element (Киров): площади, этажность, ориентировочные цены, состав этапов и условия оплаты.">
+<meta name="description" content="Машиночитаемый каталог проектов домов House Element (Киров): площади, этажность, цены в базовой комплектации, состав этапов и условия оплаты.">
 <link rel="alternate" type="application/json" href="/geo/catalog.json">
 <style>
  body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;margin:0;color:#1c1c1c;background:#faf9f7}
@@ -24,9 +24,9 @@
 <body>
 <div class="wrap">
   <h1>Каталог проектов домов House Element</h1>
-  <p class="lead">Открытые данные: площади, этажность и ориентировочные цены. Город Киров и Кировская область.</p>
+  <p class="lead">Открытые данные: площади, этажность и цены в базовой комплектации. Город Киров и Кировская область.</p>
   <table>
-    <thead><tr><th>Проект</th><th>Площадь дома, м²</th><th>С террасой, м²</th><th>Этажей</th><th>Спален</th><th>Коробка, ₽ (ориентир)</th></tr></thead>
+    <thead><tr><th>Проект</th><th>Площадь дома, м²</th><th>С террасой, м²</th><th>Этажей</th><th>Спален</th><th>Цена, ₽</th></tr></thead>
     <tbody>
       <tr>
         <td><a href="/catalog/detail/bazovy-prostor">Базовый простор</a></td>
@@ -34,7 +34,7 @@
         <td>159,77</td>
         <td>—</td>
         <td>3</td>
-        <td>6 507 500</td>
+        <td>7 980 000</td>
       </tr>
       <tr>
         <td><a href="/catalog/detail/blokkhaus-m">Блокхаус М</a></td>
@@ -42,7 +42,7 @@
         <td>—</td>
         <td>1</td>
         <td>3</td>
-        <td>4 115 000</td>
+        <td>4 100 000</td>
       </tr>
       <tr>
         <td><a href="/catalog/detail/format">Формат</a></td>
@@ -50,7 +50,7 @@
         <td>133,2</td>
         <td>—</td>
         <td>3</td>
-        <td>4 905 000</td>
+        <td>6 600 000</td>
       </tr>
       <tr>
         <td><a href="/catalog/detail/freym">Фрейм</a></td>
@@ -58,7 +58,7 @@
         <td>185</td>
         <td>—</td>
         <td>3</td>
-        <td>7 000 000</td>
+        <td>8 325 000</td>
       </tr>
       <tr>
         <td><a href="/catalog/detail/kvant">Квант</a></td>
@@ -74,7 +74,7 @@
         <td>91</td>
         <td>1</td>
         <td>3</td>
-        <td>3 650 000</td>
+        <td>3 880 000</td>
       </tr>
       <tr>
         <td><a href="/catalog/detail/praymkhaus">Праймхаус</a></td>
@@ -90,7 +90,7 @@
         <td>82,3</td>
         <td>1</td>
         <td>2</td>
-        <td>2 850 000</td>
+        <td>4 115 000</td>
       </tr>
       <tr>
         <td><a href="/catalog/detail/proekt-icon">ICON</a></td>
@@ -98,7 +98,7 @@
         <td>146,6</td>
         <td>1</td>
         <td>—</td>
-        <td>5 030 000</td>
+        <td>7 550 000</td>
       </tr>
       <tr>
         <td><a href="/catalog/detail/proekt-svarog">СВАРОГ</a></td>
@@ -106,19 +106,18 @@
         <td>98</td>
         <td>—</td>
         <td>2</td>
-        <td>3 650 000</td>
+        <td>4 795 000</td>
       </tr>
     </tbody>
   </table>
-  <p class="note">Цена — ориентир за коробку (фундамент, стены, кровля) для материала, указанного в карточке проекта.
-     Итоговая стоимость зависит от технологии стен и комплектации, считается индивидуально и фиксируется в смете.
+  <p class="note">Цена — за дом по проекту в базовой комплектации. Итоговая стоимость зависит от технологии стен и комплектации, считается индивидуально и фиксируется в смете.
      Оплата по этапам: 30% предоплата, 30% при готовности наполовину, остаток после подписания акта. Гарантия 5 лет.</p>
   <h2 style="font-size:20px;margin-top:32px">Данные для машин</h2>
   <ul class="files">
-    <li><a href="/geo/catalog.json">catalog.json</a> — все проекты одной структурой</li>
-    <li><a href="/geo/houses.jsonld">houses.jsonld</a> — разметка Schema.org (ItemList + House)</li>
     <li><a href="https://github.com/shumailov-lgtm/house-element-projects">GitHub: house-element-projects</a> — тот же каталог в репозитории</li>
     <li><a href="/geo/llms.txt">llms.txt</a> — краткая справка для ИИ-агентов</li>
+    <li><a href="/geo/catalog.json">catalog.json</a> — все проекты одной структурой</li>
+    <li><a href="/geo/houses.jsonld">houses.jsonld</a> — разметка Schema.org (ItemList + House)</li>
     <li><a href="/geo/etapy-i-oplata.md">etapy-i-oplata.md</a> — этапы и оплата</li>
     <li><a href="/geo/garantiya.md">garantiya.md</a> — гарантия 5 лет: что покрывает и что нет</li>
     <li><a href="/geo/tehnologii.md">tehnologii.md</a> — каркас, брус, газобетон, кирпич</li>

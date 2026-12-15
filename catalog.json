@@ -17,7 +17,7 @@
     ]
   },
   "notes": {
-    "prices": "Ориентир за коробку (фундамент, стены, кровля) для материала, указанного в карточке. Точная стоимость — после расчёта, фиксируется в смете.",
+    "prices": "Цена — за дом по проекту в базовой комплектации, для материала, указанного в карточке. Точная стоимость — после расчёта, фиксируется в смете.",
     "payment": "Шесть этапов. По каждому: 30% предоплата, 30% при готовности наполовину, остаток после подписания акта.",
     "areas": "Для каждого проекта указаны площадь дома и площадь с террасой (крыльцом)."
   },
@@ -34,7 +34,7 @@
       "bedrooms": 3,
       "bathrooms": null,
       "shell_material_for_price": "кирпич",
-      "price_rub_from": 6507500,
+      "price_rub_from": 7980000,
       "price_per_m2_rub": 50000,
       "characteristics": "Площадь дома — 130,15 м²; с террасой и крыльцом 159,77 м² (терраса 24,58 м², крыльцо 5,04 м²) • Габариты — 13,63 × 11,48 м • Спален — 3 • Для семьи с двумя детьми&nbsp;",
       "summary": ""
@@ -51,7 +51,7 @@
       "bedrooms": 3,
       "bathrooms": 2,
       "shell_material_for_price": "кирпич",
-      "price_rub_from": 4115000,
+      "price_rub_from": 4100000,
       "price_per_m2_rub": 50000,
       "characteristics": "",
       "summary": ""
@@ -68,7 +68,7 @@
       "bedrooms": 3,
       "bathrooms": null,
       "shell_material_for_price": "кирпич",
-      "price_rub_from": 4905000,
+      "price_rub_from": 6600000,
       "price_per_m2_rub": 50000,
       "characteristics": "Площадь дома — 98,1 м²; с террасой 133,2 м² (терраса 35,1 м²) • Спален — 3 • Для семьи с двумя детьми&nbsp;",
       "summary": ""
@@ -85,7 +85,7 @@
       "bedrooms": 3,
       "bathrooms": null,
       "shell_material_for_price": "кирпич",
-      "price_rub_from": 7000000,
+      "price_rub_from": 8325000,
       "price_per_m2_rub": 50000,
       "characteristics": "Площадь дома — 140 м²; с террасой 185 м² (терраса 45 м²) • Для семьи 4–6 человек • Спален — 3 + кабинет",
       "summary": ""
@@ -119,7 +119,7 @@
       "bedrooms": 3,
       "bathrooms": null,
       "shell_material_for_price": "кирпич",
-      "price_rub_from": 3650000,
+      "price_rub_from": 3880000,
       "price_per_m2_rub": 50000,
       "characteristics": "",
       "summary": ""
@@ -153,7 +153,7 @@
       "bedrooms": 2,
       "bathrooms": 1,
       "shell_material_for_price": "кирпич",
-      "price_rub_from": 2850000,
+      "price_rub_from": 4115000,
       "price_per_m2_rub": null,
       "characteristics": "",
       "summary": ""
@@ -170,7 +170,7 @@
       "bedrooms": null,
       "bathrooms": null,
       "shell_material_for_price": "кирпич",
-      "price_rub_from": 5030000,
+      "price_rub_from": 7550000,
       "price_per_m2_rub": null,
       "characteristics": "",
       "summary": ""
@@ -187,7 +187,7 @@
       "bedrooms": 2,
       "bathrooms": null,
       "shell_material_for_price": "кирпич",
-      "price_rub_from": 3650000,
+      "price_rub_from": 4795000,
       "price_per_m2_rub": null,
       "characteristics": "",
       "summary": ""
